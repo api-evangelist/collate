@@ -72,9 +72,135 @@ Collate is the commercial company behind OpenMetadata, the open-source unified m
 
 Everything profiled for Collate is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/collate/](https://apis.io/providers/collate/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (127)
 
-- [OpenMetadata REST API](https://apis.io/apis/collate/collate-openmetadata-rest-api/) — The OpenMetadata REST API — a JWT-authenticated (Bearer) CRUD API over every data asset and governance entity in OpenMetadata (databases, schemas, tables,…
+- [Collate Activity Stream API](https://apis.io/apis/collate/collate-activity-stream-api/) — Lightweight activity notifications for dashboards and feeds.
+- [Collate Agent Executions API](https://apis.io/apis/collate/collate-agent-executions-api/) — `Agent Executions` are time-series records of AI agent execution runs, capturing observability metrics, governance checks, and performance data.
+- [Collate AI Applications API](https://apis.io/apis/collate/collate-ai-applications-api/) — `AI Applications` are autonomous software entities that use LLM models to perform tasks, make decisions, and interact with data sources.
+- [Collate AI Audit Reports API](https://apis.io/apis/collate/collate-ai-audit-reports-api/) — Auto-generated audit packs (JSON/PDF evidence bundles) for AI governance. Submitted asynchronously and consumed by auditors and regulators.
+- [Collate AI Context API](https://apis.io/apis/collate/collate-ai-context-api/) — Question-anchored AI context discovery: semantically search the company-knowledge layer (glossary terms, metrics, articles) and route each hit to the…
+- [Collate AI Framework Controls API](https://apis.io/apis/collate/collate-ai-framework-controls-api/) — Controls within an AI Governance Framework (e.g. EU AI Act Article 10).
+- [Collate AI Governance API](https://apis.io/apis/collate/collate-ai-governance-api/) — Cross-asset AI governance endpoints: intake checks, submitForReview, approve, reject, shadow triage.
+- [Collate AI Governance Frameworks API](https://apis.io/apis/collate/collate-ai-governance-frameworks-api/) — Workspace-level AI governance frameworks (EU AI Act, NIST AI RMF, ISO/IEC 42001, custom). Enabled frameworks drive per-asset compliance assessments.
+- [Collate AI Governance Policies API](https://apis.io/apis/collate/collate-ai-governance-policies-api/) — `AI Governance Policies` define rules, compliance requirements, bias thresholds, and control measures for AI agents and models.
+- [Collate Announcements API](https://apis.io/apis/collate/collate-announcements-api/) — Time-bound notifications for data assets
+- [Collate API Collections API](https://apis.io/apis/collate/collate-api-collections-api/) — A `API Collection` is an optional way of grouping API Endpoints that belong to a API Service.
+- [Collate API Endpoint API](https://apis.io/apis/collate/collate-api-endpoint-api/) — A `API Endpoint` is a specific endpoint of an API that is part of an API Collection..
+- [Collate API Services API](https://apis.io/apis/collate/collate-api-services-api/) — APIs related `API Service` entities, such as REST or MicroService.
+- [Collate Apps API](https://apis.io/apis/collate/collate-apps-api/) — Apps marketplace holds to application available for Open-metadata
+- [Collate Attachments API](https://apis.io/apis/collate/collate-attachments-api/) — APIs related to uploading attachments.
+- [Collate Audit Logs API](https://apis.io/apis/collate/collate-audit-logs-api/) — APIs for listing user initiated change events persisted for auditing
+- [Collate Bots API](https://apis.io/apis/collate/collate-bots-api/) — A `Bot` automates tasks, such as ingesting metadata, and running data quality It performs this task as a special user in the system.
+- [Collate Change Summary API](https://apis.io/apis/collate/collate-changesummary-api/) — APIs to retrieve change summary metadata for entities. Change summary tracks who changed each field, the source of the change (e.g., Suggested for…
+- [Collate Charts API](https://apis.io/apis/collate/collate-charts-api/) — A `Chart` are computed from data presents data visually and can be part of `Dashboards`.
+- [Collate Classifications API](https://apis.io/apis/collate/collate-classifications-api/) — These APIs are related to `Classification` and `Tags`. A `Classification` entity contains hierarchical terms called `Tags` used for categorizing and…
+- [Collate Columns API](https://apis.io/apis/collate/collate-columns-api/) — Columns represent individual data fields within tables and dashboard data models. This API provides operations to update column metadata such as tags,…
+- [Collate Containers API](https://apis.io/apis/collate/collate-containers-api/) — A Container is an abstraction for any path(including the top level eg. bucket in S3) storing data in an Object store such as S3, GCP, Azure. It maps a…
+- [Collate Context Center Drive Files API](https://apis.io/apis/collate/collate-context-center-drive-files-api/) — APIs for managing files in the Context Center Drive.
+- [Collate Context Center Drive Folders API](https://apis.io/apis/collate/collate-context-center-drive-folders-api/) — APIs for managing folders in the Context Center Drive.
+- [Collate Context Center Pages API](https://apis.io/apis/collate/collate-context-center-pages-api/) — APIs related to Context Center pages (articles and quick links).
+- [Collate Context Memories API](https://apis.io/apis/collate/collate-context-memories-api/) — APIs for managing reusable Context Center memories.
+- [Collate CSV API](https://apis.io/apis/collate/collate-csv-api/) — CSV import and export metadata APIs.
+- [Collate CSV Async Jobs API](https://apis.io/apis/collate/collate-csv-async-jobs-api/) — CSV import and export job status APIs.
+- [Collate Dashboard Data Models API](https://apis.io/apis/collate/collate-dashboard-data-models-api/) — `Data Models` are the schemas used to build dashboards, charts, or other data assets.
+- [Collate Dashboard Services API](https://apis.io/apis/collate/collate-dashboard-services-api/) — The Dashboard Services API from Collate — 14 operation(s) for dashboard services.
+- [Collate Dashboards API](https://apis.io/apis/collate/collate-dashboards-api/) — Dashboards are computed from data and visually present data, metrics, and KPIs. They are typically updated in real-time and allow interactive data exploration.
+- [Collate Data Contracts API](https://apis.io/apis/collate/collate-data-contracts-api/) — `DataContract` defines the schema and quality guarantees for a data asset.
+- [Collate Data Quality API](https://apis.io/apis/collate/collate-data-quality-api/) — APIs to retrieve dimensional test case results data.
+- [Collate Database Schemas API](https://apis.io/apis/collate/collate-database-schemas-api/) — A `Database Schema` is collection of tables, views, stored procedures, and other database objects.
+- [Collate Database Services API](https://apis.io/apis/collate/collate-database-services-api/) — `Database Service` is a service such as MySQL, BigQuery, Redshift, Postgres, or Snowflake. Alternative terms such as Database Cluster, Database Server…
+- [Collate Databases API](https://apis.io/apis/collate/collate-databases-api/) — A `Database` also referred to as `Database Catalog` is a collection of schemas.
+- [Collate Directories API](https://apis.io/apis/collate/collate-directories-api/) — A `Directory` is a folder or organizational unit in a Drive Service that can contain files, spreadsheets, and other directories.
+- [Collate Document Store API](https://apis.io/apis/collate/collate-document-store-api/) — A `Document` is an generic entity in OpenMetadata.
+- [Collate Domains API](https://apis.io/apis/collate/collate-domains-api/) — A `Data Product` or `Data as a Product` is a logical unit that contains all components to process and store domain data for analytical or data-intensive use…
+- [Collate Drive Services API](https://apis.io/apis/collate/collate-drive-services-api/) — `Drive Service` is a cloud file storage service such as Google Drive, OneDrive, SharePoint, Box, or Dropbox where documents, spreadsheets, and other files…
+- [Collate Events API](https://apis.io/apis/collate/collate-events-api/) — The `Events` are changes to metadata and are sent when entities are created, modified, or updated. External systems can subscribe to events using event…
+- [Collate Feeds API](https://apis.io/apis/collate/collate-feeds-api/) — Feeds API supports `Activity Feeds` and `Conversation Threads`.
+- [Collate Files API](https://apis.io/apis/collate/collate-files-api/) — A `File` is a document or resource stored in a Drive Service.
+- [Collate Glossaries API](https://apis.io/apis/collate/collate-glossaries-api/) — A `Glossary` is collection of hierarchical `GlossaryTerms`.
+- [Collate Ingestion Pipelines API](https://apis.io/apis/collate/collate-ingestion-pipelines-api/) — APIs related pipelines/workflows created by the system to ingest metadata.
+- [Collate Intake Forms API](https://apis.io/apis/collate/collate-intakeforms-api/) — An IntakeForm declares fields shown for a governance entity and which are required. Required fields are enforced at the API layer, layered on top of the…
+- [Collate Learning Resources API](https://apis.io/apis/collate/collate-learning-resources-api/) — Inline tutorials and expert content surfaced across OpenMetadata product surfaces.
+- [Collate Lineage API](https://apis.io/apis/collate/collate-lineage-api/) — The `Lineage` for a given data asset, has information of the input datasets used and the ETL pipeline that created it.
+- [Collate LLM Models API](https://apis.io/apis/collate/collate-llm-models-api/) — `LLM Models` are Large Language Model instances such as GPT-4, Claude, Llama, or custom-trained models used for AI applications.
+- [Collate LLM Services API](https://apis.io/apis/collate/collate-llm-services-api/) — `LLM Service` is a service for Large Language Model providers such as OpenAI, Anthropic, Azure OpenAI, AWS Bedrock, Google Vertex AI, or custom LLM deployments.
+- [Collate MCP Executions API](https://apis.io/apis/collate/collate-mcp-executions-api/) — `MCP Executions` are time-series records of MCP server execution sessions, capturing tool calls, resource accesses, data lineage, compliance checks, and…
+- [Collate MCP Servers API](https://apis.io/apis/collate/collate-mcp-servers-api/) — `MCP Servers` are Model Context Protocol servers that expose tools, resources, and prompts for AI applications. They enable AI governance including risk…
+- [Collate MCP Services API](https://apis.io/apis/collate/collate-mcp-services-api/) — `MCP Service` is a service for discovering and managing MCP (Model Context Protocol) servers, their tools, resources, and prompts for AI governance.
+- [Collate MCP Usage API](https://apis.io/apis/collate/collate-mcp-usage-api/) — MCP tool-call usage counters and breakdowns.
+- [Collate Messaging Services API](https://apis.io/apis/collate/collate-messaging-services-api/) — The Messaging Services API from Collate — 14 operation(s) for messaging services.
+- [Collate Metadata API](https://apis.io/apis/collate/collate-metadata-api/) — These APIs are for managing custom property definitions in OpenMetadata. Use these APIs to create custom properties with predefined data types (String,…
+- [Collate Metadata Services API](https://apis.io/apis/collate/collate-metadata-services-api/) — APIs related to creating and managing other Metadata Services that OpenMetadata integrates with such as `Apache Atlas`, `Amundsen`, etc.
+- [Collate Metrics API](https://apis.io/apis/collate/collate-metrics-api/) — `Metrics` are measurements computed from data such as `Monthly Active Users`. Some of the metrics that measures used to determine performance against an…
+- [Collate ML Model Services API](https://apis.io/apis/collate/collate-ml-model-services-api/) — The ML Model Services API from Collate — 14 operation(s) for ml model services.
+- [Collate ML Models API](https://apis.io/apis/collate/collate-ml-models-api/) — `Machine Learning Models` are algorithms trained on data to find patterns or make predictions.
+- [Collate Notification Templates API](https://apis.io/apis/collate/collate-notification-templates-api/) — Notification templates for customizing event notifications
+- [Collate Object Store Services API](https://apis.io/apis/collate/collate-object-store-services-api/) — APIs related `Object Store Service` entities, such as S3, GCS or AZURE.
+- [Collate Open Lineage API](https://apis.io/apis/collate/collate-openlineage-api/) — OpenLineage API for receiving lineage events from external systems like Spark, Airflow, etc.
+- [Collate OpenMetadata APIs API](https://apis.io/apis/collate/collate-openmetadata-apis-api/) — The OpenMetadata APIs API from Collate — 1 operation(s) for openmetadata apis.
+- [Collate Permissions API](https://apis.io/apis/collate/collate-permissions-api/) — APIs related to getting access permission for a User.
+- [Collate Personas API](https://apis.io/apis/collate/collate-personas-api/) — A `Persona` is to represent job function a user does. OpenMetadata uses Persona to define customizable experience in the UI.
+- [Collate Pipeline Services API](https://apis.io/apis/collate/collate-pipeline-services-api/) — The Pipeline Services API from Collate — 13 operation(s) for pipeline services.
+- [Collate Pipelines API](https://apis.io/apis/collate/collate-pipelines-api/) — A `Pipeline` enables the flow of data from source to destination through a series of processing steps. ETL is a type of pipeline where the series of steps…
+- [Collate Policies API](https://apis.io/apis/collate/collate-policies-api/) — A `Policy` defines control that needs to be applied across different Data Entities.
+- [Collate Prompt Templates API](https://apis.io/apis/collate/collate-prompt-templates-api/) — `Prompt Templates` are reusable, parameterized templates for LLM interactions that ensure consistent and effective prompting across AI agents.
+- [Collate Queries API](https://apis.io/apis/collate/collate-queries-api/) — A `Query` entity represents a SQL query associated with data assets it is run against.
+- [Collate Query Cost Record Manager API](https://apis.io/apis/collate/collate-query-cost-record-manager-api/) — APIs to query cost records from usage workflow.
+- [Collate RDF API](https://apis.io/apis/collate/collate-rdf-api/) — APIs for RDF and SPARQL operations
+- [Collate RDF Reindex API](https://apis.io/apis/collate/collate-rdf-reindex-api/) — APIs related to RDF reindexing failures and status.
+- [Collate RDF SQL API](https://apis.io/apis/collate/collate-rdf-sql-api/) — Execute SQL queries over RDF data
+- [Collate Reports (beta) API](https://apis.io/apis/collate/collate-reports-beta-api/) — `Reports` are static information computed from data periodically that includes data in text, table, and visual form.
+- [Collate Roles API](https://apis.io/apis/collate/collate-roles-api/) — A `Role` is a collection of `Policies` that provides access control. A user or a team can be assigned one or multiple roles that provide privileges to a…
+- [Collate SCIM API](https://apis.io/apis/collate/collate-scim-api/) — SCIM 2.0 compliant user and group provisioning endpoints.
+- [Collate Search API](https://apis.io/apis/collate/collate-search-api/) — APIs related to search and suggest.
+- [Collate Search Reindex API](https://apis.io/apis/collate/collate-search-reindex-api/) — APIs related to search reindexing failures and status.
+- [Collate Search Services API](https://apis.io/apis/collate/collate-search-services-api/) — APIs related `Search Service` entities, such as ElasticSearch, OpenSearch.
+- [Collate Security Services API](https://apis.io/apis/collate/collate-security-services-api/) — APIs related to Security Service entities, such as Apache Ranger.
+- [Collate Services API](https://apis.io/apis/collate/collate-services-api/) — Cross-service-type APIs spanning every kind of service in one request.
+- [Collate Spreadsheets API](https://apis.io/apis/collate/collate-spreadsheets-api/) — A `Spreadsheet` is a file format for organizing data in a tabular format, like Google Sheets or Excel files.
+- [Collate Stored Procedures API](https://apis.io/apis/collate/collate-stored-procedures-api/) — A `StoredProcedure` entity that contains the set of code statements with an assigned name .
+- [Collate Swagger.json API](https://apis.io/apis/collate/collate-swagger-json-api/) — The Swagger.json API from Collate — 1 operation(s) for swagger.json.
+- [Collate Swagger.yaml API](https://apis.io/apis/collate/collate-swagger-yaml-api/) — The Swagger.yaml API from Collate — 1 operation(s) for swagger.yaml.
+- [Collate System API](https://apis.io/apis/collate/collate-system-api/) — System diagnostics providing a performance snapshot for load test correlation
+- [Collate Tables API](https://apis.io/apis/collate/collate-tables-api/) — `Table` organizes data in rows and columns and is defined in a `Database Schema`.
+- [Collate Task Form Schemas API](https://apis.io/apis/collate/collate-task-form-schemas-api/) — Form schemas for task types
+- [Collate Tasks API](https://apis.io/apis/collate/collate-tasks-api/) — Tasks for data governance workflows
+- [Collate Teams API](https://apis.io/apis/collate/collate-teams-api/) — A `Team` is a group of zero or more users and/or other teams. Teams can own zero or more data assets. Hierarchical teams are supported `Organization` ->…
+- [Collate Test Case Incident Manager API](https://apis.io/apis/collate/collate-test-case-incident-manager-api/) — APIs to test case incident status from incident manager.
+- [Collate Test Case Results API](https://apis.io/apis/collate/collate-test-case-results-api/) — Test case results are the results of running a test case on a dataset. This resource provides APIs to manage test case results.
+- [Collate Test Cases API](https://apis.io/apis/collate/collate-test-cases-api/) — Test case is a test definition to capture data quality tests against tables, columns, and other data assets.
+- [Collate Test Definitions API](https://apis.io/apis/collate/collate-test-definitions-api/) — `Test Definition` is a definition of a type of test using which test cases are created that run against data to capture data quality.
+- [Collate Test Suites API](https://apis.io/apis/collate/collate-test-suites-api/) — `TestSuite` is a set of test cases grouped together to capture data quality.
+- [Collate Test Support API](https://apis.io/apis/collate/collate-testsupport-api/) — Admin-only read-only search introspection for tests
+- [Collate Topics API](https://apis.io/apis/collate/collate-topics-api/) — A `Topic` is a feed or an event stream in a `Messaging Service` into which publishers publish messages and consumed by consumers.
+- [Collate Usage API](https://apis.io/apis/collate/collate-usage-api/) — APIs related usage of data assets.
+- [Collate Users API](https://apis.io/apis/collate/collate-users-api/) — A `User` represents a user of OpenMetadata. A user can be part of 0 or more teams. A special type of user called Bot is used for automation. A user can be…
+- [Collate Vector Search API](https://apis.io/apis/collate/collate-vector-search-api/) — APIs for vector-based semantic search.
+- [Collate Workflow Definitions API](https://apis.io/apis/collate/collate-workflow-definitions-api/) — A `Workflow Definition` is a configured workflow setup for a given governance task.
+- [Collate Workflow Instance States API](https://apis.io/apis/collate/collate-workflow-instance-states-api/) — A Workflow Instance State is a specific state of a Workflow Instance.
+- [Collate Workflow Instances API](https://apis.io/apis/collate/collate-workflow-instances-api/) — A Workflow Instance is a specific instance of a Workflow Definition.
+- [Collate Worksheets API](https://apis.io/apis/collate/collate-worksheets-api/) — A `Worksheet` is an individual sheet or tab within a Spreadsheet.
+- [Collate Change Requests API](https://apis.io/apis/collate/collate-change-requests-api/) — Edits to approval-gated fields, waiting for or finished with review.
+- [Collate Conversations API](https://apis.io/apis/collate/collate-conversations-api/) — User conversations associated with metadata entities.
+- [Collate Data Quality Dimensions API](https://apis.io/apis/collate/collate-data-quality-dimensions-api/) — A `Data Quality Dimension` classifies what a test is checking, such as Completeness or Accuracy. Test definitions and test cases reference a dimension by…
+- [Collate Linked Data API](https://apis.io/apis/collate/collate-linked-data-api/) — Authenticated dereferencing for OpenMetadata IRIs.
+- [Collate MCP OAuth Clients API](https://apis.io/apis/collate/collate-mcp-oauth-clients-api/) — Administer registered MCP OAuth clients.
+- [Collate Metric Groups API](https://apis.io/apis/collate/collate-metric-groups-api/) — A `Metric Group` is a named collection of Metrics, such as `Profitability` or `Supply Chain`. Groups organize metrics for browsing and governance without…
+- [Collate Ontologies API](https://apis.io/apis/collate/collate-ontologies-api/) — Independent ontology definitions governed through approval workflows.
+- [Collate Ontology AI API](https://apis.io/apis/collate/collate-ontology-ai-api/) — Optional, review-gated AI proposals for Ontology.
+- [Collate Ontology Axioms API](https://apis.io/apis/collate/collate-ontology-axioms-api/) — Governed OWL axioms authored in Ontology.
+- [Collate Ontology Bulk API](https://apis.io/apis/collate/collate-ontology-bulk-api/) — Typed QTT-style Ontology bulk authoring.
+- [Collate Ontology Change Sets API](https://apis.io/apis/collate/collate-ontology-change-sets-api/) — Durable, reversible Ontology authoring sessions.
+- [Collate Ontology Concepts API](https://apis.io/apis/collate/collate-ontology-concepts-api/) — Independent ontology definitions governed through approval workflows.
+- [Collate Ontology Edit Locks API](https://apis.io/apis/collate/collate-ontology-edit-locks-api/) — Renewable Ontology authoring leases.
+- [Collate Ontology Impacts API](https://apis.io/apis/collate/collate-ontology-impacts-api/) — Version-bound ontology impact analysis.
+- [Collate Ontology Packs API](https://apis.io/apis/collate/collate-ontology-packs-api/) — Verified Ontology library catalogue.
+- [Collate Ontology Patterns API](https://apis.io/apis/collate/collate-ontology-patterns-api/) — Governed Ontology modeling patterns.
+- [Collate Ontology Properties API](https://apis.io/apis/collate/collate-ontology-properties-api/) — Independent ontology definitions governed through approval workflows.
+- [Collate Ontology Reasoning API](https://apis.io/apis/collate/collate-ontology-reasoning-api/) — Scoped materialized-inference explanations.
+- [Collate Ontology Relationship Types API](https://apis.io/apis/collate/collate-ontology-relationship-types-api/) — Governed semantic predicates used to connect ontology concepts.
+- [Collate Ontology Releases API](https://apis.io/apis/collate/collate-ontology-releases-api/) — Immutable captured ontology definitions and their workflow status.
+- [Collate Search Index API](https://apis.io/apis/collate/collate-search-index-api/) — A `SearchIndex` is a index mapping for indexing documents in a `Search Service`.
 
 ### Published properties
 
@@ -92,6 +218,49 @@ Model Context Protocol servers that expose the API to agents.
 
 - [openmetadata](https://apis.io/servers/collate/openmetadata/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Collate Agentic Access](https://apis.io/agentic-access/collate/collate-agentic-access/)
+
+#### JSON Schema (265)
+
+The data models the API reads and writes.
+
+- [ActivityEvent](https://apis.io/schemas/collate/collate-activity-event/)
+- [ActivityEventList](https://apis.io/schemas/collate/collate-activity-event-list/)
+- [AddLineage](https://apis.io/schemas/collate/collate-add-lineage/)
+- [AgentExecution](https://apis.io/schemas/collate/collate-agent-execution/)
+- [AgentExecutionList](https://apis.io/schemas/collate/collate-agent-execution-list/)
+- [AggregationRequest](https://apis.io/schemas/collate/collate-aggregation-request/)
+- [AIApplication](https://apis.io/schemas/collate/collate-aiapplication/)
+- [AIApplicationList](https://apis.io/schemas/collate/collate-aiapplication-list/)
+- [AIGovernanceBulkTriageRequest](https://apis.io/schemas/collate/collate-aigovernance-bulk-triage-request/)
+- [AIGovernancePolicy](https://apis.io/schemas/collate/collate-aigovernance-policy/)
+- [AIGovernancePolicyList](https://apis.io/schemas/collate/collate-aigovernance-policy-list/)
+- [AIGovernanceTransitionRequest](https://apis.io/schemas/collate/collate-aigovernance-transition-request/)
+- [Announcement](https://apis.io/schemas/collate/collate-announcement/)
+- [AnnouncementList](https://apis.io/schemas/collate/collate-announcement-list/)
+- [ApiService](https://apis.io/schemas/collate/collate-api-service/)
+- [APICollection](https://apis.io/schemas/collate/collate-apicollection/)
+- [APICollectionList](https://apis.io/schemas/collate/collate-apicollection-list/)
+- [APIEndpoint](https://apis.io/schemas/collate/collate-apiendpoint/)
+- [APIEndpointList](https://apis.io/schemas/collate/collate-apiendpoint-list/)
+- [APIServiceList](https://apis.io/schemas/collate/collate-apiservice-list/)
+- [App](https://apis.io/schemas/collate/collate-app/)
+- [AppMarketPlaceDefinition](https://apis.io/schemas/collate/collate-app-market-place-definition/)
+- [AppRunRecord](https://apis.io/schemas/collate/collate-app-run-record/)
+- [AssetKey](https://apis.io/schemas/collate/collate-asset-key/)
+- [AssetKnowledge](https://apis.io/schemas/collate/collate-asset-knowledge/)
+- …and 240 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Collate Context](https://apis.io/jsonld/collate/collate-context/)
+
 #### Collections (1)
 
 Postman and Open Collection request collections.
@@ -103,6 +272,12 @@ Postman and Open Collection request collections.
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Collate Openmetadata Overlay](https://apis.io/overlays/collate/collate-openmetadata-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Collate API Rules](https://apis.io/rules/collate/collate-rules/)
 
 #### Security (3)
 
@@ -126,37 +301,38 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Terms of service](https://collate.com/legal/terms)
 - [Privacy policy](https://collate.com/legal/privacy)
 - [GitHub](https://github.com/open-metadata)
+- [Status](https://status.collate.com/)
 
 ## API Evangelist rating
 
-**Kin Score 50.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 66.5** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 48.0 |
-| Contract governance | 18.2 |
-| Operational transparency | 36.8 |
+| Contract quality | 69.5 |
+| Contract governance | 35.6 |
+| Operational transparency | 50.0 |
 | Developer ergonomics | 78.6 |
-| Access clarity | 27.6 |
+| Access clarity | 37.2 |
 
-**Agent readiness 57.1** — agent-ready (gated down from agent-native)
+**Agent readiness 60.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
-| Reversibility Documented | — |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
@@ -165,6 +341,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
