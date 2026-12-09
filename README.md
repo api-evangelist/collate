@@ -224,10 +224,11 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Collate Agentic Access](https://apis.io/agentic-access/collate/collate-agentic-access/)
 
-#### JSON Schema (265)
+#### JSON Schema (336)
 
 The data models the API reads and writes.
 
+- [AcquireOntologyEditLock](https://apis.io/schemas/collate/collate-acquire-ontology-edit-lock/)
 - [ActivityEvent](https://apis.io/schemas/collate/collate-activity-event/)
 - [ActivityEventList](https://apis.io/schemas/collate/collate-activity-event-list/)
 - [AddLineage](https://apis.io/schemas/collate/collate-add-lineage/)
@@ -251,9 +252,8 @@ The data models the API reads and writes.
 - [App](https://apis.io/schemas/collate/collate-app/)
 - [AppMarketPlaceDefinition](https://apis.io/schemas/collate/collate-app-market-place-definition/)
 - [AppRunRecord](https://apis.io/schemas/collate/collate-app-run-record/)
-- [AssetKey](https://apis.io/schemas/collate/collate-asset-key/)
-- [AssetKnowledge](https://apis.io/schemas/collate/collate-asset-knowledge/)
-- …and 240 more published on APIs.io
+- [ApplyOntologyChangeSet](https://apis.io/schemas/collate/collate-apply-ontology-change-set/)
+- …and 311 more published on APIs.io
 
 #### JSON-LD (1)
 
